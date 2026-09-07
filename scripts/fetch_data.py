@@ -10,9 +10,10 @@ import numpy as np
 from datetime import datetime, timedelta
 import time
 import json
+import os
 
 # Configuration
-API_KEY = "CG-P48dvmsF8VwaAR68yt274Dvu"
+API_KEY = os.environ["COINGECKO_API_KEY"]
 BASE_URL = "https://api.coingecko.com/api/v3"
 
 # Cryptocurrency mapping: Symbol -> CoinGecko ID

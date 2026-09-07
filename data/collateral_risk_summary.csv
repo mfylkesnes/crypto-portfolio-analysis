@@ -1,0 +1,9 @@
+Metric,Value,Interpretation
+Portfolio Max Drawdown,49.26%,Lower is better for collateral
+Average Individual Max Drawdown,52.52%,Portfolio significantly outperforms
+Worst Individual Max Drawdown,63.76%,Portfolio much safer than worst asset
+Best Individual Max Drawdown,21.43%,Portfolio competitive with best asset
+Portfolio Risk Reduction vs Average,6%,Diversification benefit
+Portfolio Risk Reduction vs Worst,23%,Risk mitigation benefit
+Number of Assets > 50% Drawdown,6,High-risk individual assets
+Number of Assets > 60% Drawdown,5,Very high-risk individual assets

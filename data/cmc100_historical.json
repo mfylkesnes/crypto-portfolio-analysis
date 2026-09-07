@@ -1,0 +1,3042 @@
+[
+  {
+    "date": "2025-01-01",
+    "timestamp": "2025-01-01T00:00:00Z",
+    "index_value": 199.21,
+    "index_name": "CMC100",
+    "constituents": [
+      {
+        "id": 1,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "weight": 62.17
+      },
+      {
+        "id": 1027,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "weight": 13.49
+      },
+      {
+        "id": 52,
+        "symbol": "XRP",
+        "name": "XRP",
+        "weight": 4.01
+      },
+      {
+        "id": 1839,
+        "symbol": "BNB",
+        "name": "BNB",
+        "weight": 3.39
+      },
+      {
+        "id": 5426,
+        "symbol": "SOL",
+        "name": "Solana",
+        "weight": 3.07
+      },
+      {
+        "id": 74,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "weight": 1.56
+      },
+      {
+        "id": 2010,
+        "symbol": "ADA",
+        "name": "Cardano",
+        "weight": 1.0
+      },
+      {
+        "id": 1958,
+        "symbol": "TRX",
+        "name": "TRON",
+        "weight": 0.74
+      },
+      {
+        "id": 5805,
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "weight": 0.49
+      },
+      {
+        "id": 11419,
+        "symbol": "TON",
+        "name": "Toncoin",
+        "weight": 0.47
+      },
+      {
+        "id": 1975,
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "weight": 0.43
+      },
+      {
+        "id": 5994,
+        "symbol": "SHIB",
+        "name": "Shiba Inu",
+        "weight": 0.42
+      },
+      {
+        "id": 20947,
+        "symbol": "SUI",
+        "name": "Sui",
+        "weight": 0.41
+      },
+      {
+        "id": 11092,
+        "symbol": "BGB",
+        "name": "Bitget Token",
+        "weight": 0.4
+      },
+      {
+        "id": 4642,
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "weight": 0.35
+      },
+      {
+        "id": 512,
+        "symbol": "XLM",
+        "name": "Stellar",
+        "weight": 0.34
+      },
+      {
+        "id": 6636,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "weight": 0.34
+      },
+      {
+        "id": 1831,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "weight": 0.29
+      },
+      {
+        "id": 3957,
+        "symbol": "LEO",
+        "name": "UNUS SED LEO",
+        "weight": 0.28
+      },
+      {
+        "id": 24478,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "weight": 0.28
+      },
+      {
+        "id": 7083,
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "weight": 0.27
+      },
+      {
+        "id": 32196,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "weight": 0.27
+      },
+      {
+        "id": 2,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "weight": 0.26
+      },
+      {
+        "id": 6535,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "weight": 0.19
+      },
+      {
+        "id": 21794,
+        "symbol": "APT",
+        "name": "Aptos",
+        "weight": 0.16
+      },
+      {
+        "id": 7278,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "weight": 0.16
+      },
+      {
+        "id": 8916,
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "weight": 0.16
+      },
+      {
+        "id": 27075,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "weight": 0.14
+      },
+      {
+        "id": 1321,
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "weight": 0.13
+      },
+      {
+        "id": 3635,
+        "symbol": "CRO",
+        "name": "Cronos",
+        "weight": 0.13
+      },
+      {
+        "id": 28321,
+        "symbol": "POL",
+        "name": "POL (prev. MATIC)",
+        "weight": 0.13
+      },
+      {
+        "id": 29420,
+        "symbol": "VIRTUAL",
+        "name": "Virtuals Protocol",
+        "weight": 0.13
+      },
+      {
+        "id": 3077,
+        "symbol": "VET",
+        "name": "VeChain",
+        "weight": 0.12
+      },
+      {
+        "id": 5690,
+        "symbol": "RENDER",
+        "name": "Render",
+        "weight": 0.12
+      },
+      {
+        "id": 328,
+        "symbol": "XMR",
+        "name": "Monero",
+        "weight": 0.12
+      },
+      {
+        "id": 6536,
+        "symbol": "OM",
+        "name": "MANTRA",
+        "weight": 0.12
+      },
+      {
+        "id": 22974,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "weight": 0.11
+      },
+      {
+        "id": 3897,
+        "symbol": "OKB",
+        "name": "OKB",
+        "weight": 0.1
+      },
+      {
+        "id": 11841,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "weight": 0.1
+      },
+      {
+        "id": 20396,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "weight": 0.1
+      },
+      {
+        "id": 3773,
+        "symbol": "FET",
+        "name": "Artificial Superintelligence Alliance",
+        "weight": 0.1
+      },
+      {
+        "id": 2280,
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "weight": 0.1
+      },
+      {
+        "id": 4030,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "weight": 0.09
+      },
+      {
+        "id": 30171,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "weight": 0.09
+      },
+      {
+        "id": 23095,
+        "symbol": "BONK",
+        "name": "Bonk",
+        "weight": 0.08
+      },
+      {
+        "id": 11840,
+        "symbol": "OP",
+        "name": "Optimism",
+        "weight": 0.08
+      },
+      {
+        "id": 10603,
+        "symbol": "IMX",
+        "name": "Immutable",
+        "weight": 0.08
+      },
+      {
+        "id": 3794,
+        "symbol": "ATOM",
+        "name": "Cosmos",
+        "weight": 0.08
+      },
+      {
+        "id": 4847,
+        "symbol": "STX",
+        "name": "Stacks",
+        "weight": 0.08
+      },
+      {
+        "id": 7226,
+        "symbol": "INJ",
+        "name": "Injective",
+        "weight": 0.07
+      },
+      {
+        "id": 22861,
+        "symbol": "TIA",
+        "name": "Celestia",
+        "weight": 0.07
+      },
+      {
+        "id": 2416,
+        "symbol": "THETA",
+        "name": "Theta Network",
+        "weight": 0.07
+      },
+      {
+        "id": 34466,
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "weight": 0.07
+      },
+      {
+        "id": 10804,
+        "symbol": "FLOKI",
+        "name": "FLOKI",
+        "weight": 0.06
+      },
+      {
+        "id": 6719,
+        "symbol": "GRT",
+        "name": "The Graph",
+        "weight": 0.06
+      },
+      {
+        "id": 28752,
+        "symbol": "WIF",
+        "name": "dogwifhat",
+        "weight": 0.06
+      },
+      {
+        "id": 23149,
+        "symbol": "SEI",
+        "name": "Sei",
+        "weight": 0.06
+      },
+      {
+        "id": 21159,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "weight": 0.06
+      },
+      {
+        "id": 3513,
+        "symbol": "FTM",
+        "name": "Fantom (Migrated to Sonic)",
+        "weight": 0.06
+      },
+      {
+        "id": 13502,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "weight": 0.06
+      },
+      {
+        "id": 32452,
+        "symbol": "MOVE",
+        "name": "Movement",
+        "weight": 0.06
+      },
+      {
+        "id": 7950,
+        "symbol": "FLR",
+        "name": "Flare",
+        "weight": 0.05
+      },
+      {
+        "id": 4157,
+        "symbol": "RUNE",
+        "name": "THORChain",
+        "weight": 0.05
+      },
+      {
+        "id": 8000,
+        "symbol": "LDO",
+        "name": "Lido DAO",
+        "weight": 0.05
+      },
+      {
+        "id": 8526,
+        "symbol": "RAY",
+        "name": "Raydium",
+        "weight": 0.05
+      },
+      {
+        "id": 4269,
+        "symbol": "GT",
+        "name": "GateToken",
+        "weight": 0.05
+      },
+      {
+        "id": 8425,
+        "symbol": "JASMY",
+        "name": "JasmyCoin",
+        "weight": 0.05
+      },
+      {
+        "id": 5632,
+        "symbol": "AR",
+        "name": "Arweave",
+        "weight": 0.04
+      },
+      {
+        "id": 28177,
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "weight": 0.04
+      },
+      {
+        "id": 29210,
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "weight": 0.04
+      },
+      {
+        "id": 13855,
+        "symbol": "ENS",
+        "name": "Ethereum Name Service",
+        "weight": 0.04
+      },
+      {
+        "id": 2087,
+        "symbol": "KCS",
+        "name": "KuCoin Token",
+        "weight": 0.04
+      },
+      {
+        "id": 29743,
+        "symbol": "BRETT",
+        "name": "Brett (Based)",
+        "weight": 0.04
+      },
+      {
+        "id": 6210,
+        "symbol": "SAND",
+        "name": "The Sandbox",
+        "weight": 0.04
+      },
+      {
+        "id": 2634,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "weight": 0.04
+      },
+      {
+        "id": 3155,
+        "symbol": "QNT",
+        "name": "Quant",
+        "weight": 0.04
+      },
+      {
+        "id": 4195,
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "weight": 0.04
+      },
+      {
+        "id": 32880,
+        "symbol": "KAIA",
+        "name": "Kaia",
+        "weight": 0.04
+      },
+      {
+        "id": 28298,
+        "symbol": "BEAM",
+        "name": "Beam",
+        "weight": 0.04
+      },
+      {
+        "id": 6538,
+        "symbol": "CRV",
+        "name": "Curve DAO Token",
+        "weight": 0.04
+      },
+      {
+        "id": 22691,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "weight": 0.04
+      },
+      {
+        "id": 7080,
+        "symbol": "GALA",
+        "name": "Gala",
+        "weight": 0.04
+      },
+      {
+        "id": 4558,
+        "symbol": "FLOW",
+        "name": "Flow",
+        "weight": 0.04
+      },
+      {
+        "id": 16086,
+        "symbol": "BTT",
+        "name": "BitTorrent [New]",
+        "weight": 0.04
+      },
+      {
+        "id": 2011,
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "weight": 0.04
+      },
+      {
+        "id": 1765,
+        "symbol": "EOS",
+        "name": "EOS",
+        "weight": 0.04
+      },
+      {
+        "id": 1518,
+        "symbol": "MKR",
+        "name": "Maker",
+        "weight": 0.04
+      },
+      {
+        "id": 3602,
+        "symbol": "BSV",
+        "name": "Bitcoin SV",
+        "weight": 0.03
+      },
+      {
+        "id": 5665,
+        "symbol": "HNT",
+        "name": "Helium",
+        "weight": 0.03
+      },
+      {
+        "id": 33597,
+        "symbol": "FARTCOIN",
+        "name": "Fartcoin",
+        "weight": 0.03
+      },
+      {
+        "id": 29270,
+        "symbol": "AERO",
+        "name": "Aerodrome Finance",
+        "weight": 0.03
+      },
+      {
+        "id": 1376,
+        "symbol": "NEO",
+        "name": "Neo",
+        "weight": 0.03
+      },
+      {
+        "id": 6783,
+        "symbol": "AXS",
+        "name": "Axie Infinity",
+        "weight": 0.03
+      },
+      {
+        "id": 1437,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "weight": 0.03
+      },
+      {
+        "id": 28324,
+        "symbol": "DYDX",
+        "name": "dYdX",
+        "weight": 0.03
+      },
+      {
+        "id": 1966,
+        "symbol": "MANA",
+        "name": "Decentraland",
+        "weight": 0.03
+      },
+      {
+        "id": 1720,
+        "symbol": "IOTA",
+        "name": "IOTA",
+        "weight": 0.03
+      },
+      {
+        "id": 18876,
+        "symbol": "APE",
+        "name": "ApeCoin",
+        "weight": 0.03
+      },
+      {
+        "id": 23254,
+        "symbol": "CORE",
+        "name": "Core",
+        "weight": 0.03
+      },
+      {
+        "id": 6892,
+        "symbol": "EGLD",
+        "name": "MultiversX",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "date": "2025-01-02",
+    "timestamp": "2025-01-02T00:00:00Z",
+    "index_value": 203.23,
+    "index_name": "CMC100",
+    "constituents": [
+      {
+        "id": 1,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "weight": 61.59
+      },
+      {
+        "id": 1027,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "weight": 13.31
+      },
+      {
+        "id": 52,
+        "symbol": "XRP",
+        "name": "XRP",
+        "weight": 4.39
+      },
+      {
+        "id": 1839,
+        "symbol": "BNB",
+        "name": "BNB",
+        "weight": 3.35
+      },
+      {
+        "id": 5426,
+        "symbol": "SOL",
+        "name": "Solana",
+        "weight": 3.08
+      },
+      {
+        "id": 74,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "weight": 1.58
+      },
+      {
+        "id": 2010,
+        "symbol": "ADA",
+        "name": "Cardano",
+        "weight": 1.06
+      },
+      {
+        "id": 1958,
+        "symbol": "TRX",
+        "name": "TRON",
+        "weight": 0.73
+      },
+      {
+        "id": 5805,
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "weight": 0.51
+      },
+      {
+        "id": 11419,
+        "symbol": "TON",
+        "name": "Toncoin",
+        "weight": 0.46
+      },
+      {
+        "id": 1975,
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "weight": 0.46
+      },
+      {
+        "id": 512,
+        "symbol": "XLM",
+        "name": "Stellar",
+        "weight": 0.42
+      },
+      {
+        "id": 5994,
+        "symbol": "SHIB",
+        "name": "Shiba Inu",
+        "weight": 0.42
+      },
+      {
+        "id": 20947,
+        "symbol": "SUI",
+        "name": "Sui",
+        "weight": 0.42
+      },
+      {
+        "id": 11092,
+        "symbol": "BGB",
+        "name": "Bitget Token",
+        "weight": 0.39
+      },
+      {
+        "id": 4642,
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "weight": 0.37
+      },
+      {
+        "id": 6636,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "weight": 0.36
+      },
+      {
+        "id": 1831,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "weight": 0.29
+      },
+      {
+        "id": 32196,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "weight": 0.29
+      },
+      {
+        "id": 3957,
+        "symbol": "LEO",
+        "name": "UNUS SED LEO",
+        "weight": 0.28
+      },
+      {
+        "id": 24478,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "weight": 0.27
+      },
+      {
+        "id": 7083,
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "weight": 0.27
+      },
+      {
+        "id": 2,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "weight": 0.26
+      },
+      {
+        "id": 6535,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "weight": 0.2
+      },
+      {
+        "id": 21794,
+        "symbol": "APT",
+        "name": "Aptos",
+        "weight": 0.17
+      },
+      {
+        "id": 8916,
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "weight": 0.17
+      },
+      {
+        "id": 7278,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "weight": 0.16
+      },
+      {
+        "id": 29420,
+        "symbol": "VIRTUAL",
+        "name": "Virtuals Protocol",
+        "weight": 0.15
+      },
+      {
+        "id": 27075,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "weight": 0.14
+      },
+      {
+        "id": 1321,
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "weight": 0.13
+      },
+      {
+        "id": 3635,
+        "symbol": "CRO",
+        "name": "Cronos",
+        "weight": 0.13
+      },
+      {
+        "id": 28321,
+        "symbol": "POL",
+        "name": "POL (prev. MATIC)",
+        "weight": 0.13
+      },
+      {
+        "id": 3077,
+        "symbol": "VET",
+        "name": "VeChain",
+        "weight": 0.12
+      },
+      {
+        "id": 5690,
+        "symbol": "RENDER",
+        "name": "Render",
+        "weight": 0.12
+      },
+      {
+        "id": 328,
+        "symbol": "XMR",
+        "name": "Monero",
+        "weight": 0.12
+      },
+      {
+        "id": 6536,
+        "symbol": "OM",
+        "name": "MANTRA",
+        "weight": 0.12
+      },
+      {
+        "id": 22974,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "weight": 0.12
+      },
+      {
+        "id": 3773,
+        "symbol": "FET",
+        "name": "Artificial Superintelligence Alliance",
+        "weight": 0.11
+      },
+      {
+        "id": 3897,
+        "symbol": "OKB",
+        "name": "OKB",
+        "weight": 0.1
+      },
+      {
+        "id": 11841,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "weight": 0.1
+      },
+      {
+        "id": 20396,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "weight": 0.1
+      },
+      {
+        "id": 4030,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "weight": 0.1
+      },
+      {
+        "id": 2280,
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "weight": 0.1
+      },
+      {
+        "id": 30171,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "weight": 0.09
+      },
+      {
+        "id": 11840,
+        "symbol": "OP",
+        "name": "Optimism",
+        "weight": 0.08
+      },
+      {
+        "id": 22861,
+        "symbol": "TIA",
+        "name": "Celestia",
+        "weight": 0.08
+      },
+      {
+        "id": 10603,
+        "symbol": "IMX",
+        "name": "Immutable",
+        "weight": 0.08
+      },
+      {
+        "id": 2416,
+        "symbol": "THETA",
+        "name": "Theta Network",
+        "weight": 0.08
+      },
+      {
+        "id": 34466,
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "weight": 0.08
+      },
+      {
+        "id": 3794,
+        "symbol": "ATOM",
+        "name": "Cosmos",
+        "weight": 0.08
+      },
+      {
+        "id": 4847,
+        "symbol": "STX",
+        "name": "Stacks",
+        "weight": 0.08
+      },
+      {
+        "id": 23095,
+        "symbol": "BONK",
+        "name": "Bonk",
+        "weight": 0.07
+      },
+      {
+        "id": 7226,
+        "symbol": "INJ",
+        "name": "Injective",
+        "weight": 0.07
+      },
+      {
+        "id": 6719,
+        "symbol": "GRT",
+        "name": "The Graph",
+        "weight": 0.07
+      },
+      {
+        "id": 21159,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "weight": 0.07
+      },
+      {
+        "id": 3513,
+        "symbol": "FTM",
+        "name": "Fantom (Migrated to Sonic)",
+        "weight": 0.07
+      },
+      {
+        "id": 10804,
+        "symbol": "FLOKI",
+        "name": "FLOKI",
+        "weight": 0.06
+      },
+      {
+        "id": 28752,
+        "symbol": "WIF",
+        "name": "dogwifhat",
+        "weight": 0.06
+      },
+      {
+        "id": 23149,
+        "symbol": "SEI",
+        "name": "Sei",
+        "weight": 0.06
+      },
+      {
+        "id": 13502,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "weight": 0.06
+      },
+      {
+        "id": 32452,
+        "symbol": "MOVE",
+        "name": "Movement",
+        "weight": 0.06
+      },
+      {
+        "id": 8425,
+        "symbol": "JASMY",
+        "name": "JasmyCoin",
+        "weight": 0.06
+      },
+      {
+        "id": 7950,
+        "symbol": "FLR",
+        "name": "Flare",
+        "weight": 0.05
+      },
+      {
+        "id": 4157,
+        "symbol": "RUNE",
+        "name": "THORChain",
+        "weight": 0.05
+      },
+      {
+        "id": 8000,
+        "symbol": "LDO",
+        "name": "Lido DAO",
+        "weight": 0.05
+      },
+      {
+        "id": 6210,
+        "symbol": "SAND",
+        "name": "The Sandbox",
+        "weight": 0.05
+      },
+      {
+        "id": 8526,
+        "symbol": "RAY",
+        "name": "Raydium",
+        "weight": 0.05
+      },
+      {
+        "id": 3155,
+        "symbol": "QNT",
+        "name": "Quant",
+        "weight": 0.05
+      },
+      {
+        "id": 4269,
+        "symbol": "GT",
+        "name": "GateToken",
+        "weight": 0.05
+      },
+      {
+        "id": 2011,
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "weight": 0.05
+      },
+      {
+        "id": 5632,
+        "symbol": "AR",
+        "name": "Arweave",
+        "weight": 0.04
+      },
+      {
+        "id": 28177,
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "weight": 0.04
+      },
+      {
+        "id": 29210,
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "weight": 0.04
+      },
+      {
+        "id": 13855,
+        "symbol": "ENS",
+        "name": "Ethereum Name Service",
+        "weight": 0.04
+      },
+      {
+        "id": 5665,
+        "symbol": "HNT",
+        "name": "Helium",
+        "weight": 0.04
+      },
+      {
+        "id": 2087,
+        "symbol": "KCS",
+        "name": "KuCoin Token",
+        "weight": 0.04
+      },
+      {
+        "id": 29743,
+        "symbol": "BRETT",
+        "name": "Brett (Based)",
+        "weight": 0.04
+      },
+      {
+        "id": 2634,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "weight": 0.04
+      },
+      {
+        "id": 4195,
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "weight": 0.04
+      },
+      {
+        "id": 32880,
+        "symbol": "KAIA",
+        "name": "Kaia",
+        "weight": 0.04
+      },
+      {
+        "id": 28298,
+        "symbol": "BEAM",
+        "name": "Beam",
+        "weight": 0.04
+      },
+      {
+        "id": 6538,
+        "symbol": "CRV",
+        "name": "Curve DAO Token",
+        "weight": 0.04
+      },
+      {
+        "id": 22691,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "weight": 0.04
+      },
+      {
+        "id": 7080,
+        "symbol": "GALA",
+        "name": "Gala",
+        "weight": 0.04
+      },
+      {
+        "id": 1720,
+        "symbol": "IOTA",
+        "name": "IOTA",
+        "weight": 0.04
+      },
+      {
+        "id": 4558,
+        "symbol": "FLOW",
+        "name": "Flow",
+        "weight": 0.04
+      },
+      {
+        "id": 1765,
+        "symbol": "EOS",
+        "name": "EOS",
+        "weight": 0.04
+      },
+      {
+        "id": 1518,
+        "symbol": "MKR",
+        "name": "Maker",
+        "weight": 0.04
+      },
+      {
+        "id": 3602,
+        "symbol": "BSV",
+        "name": "Bitcoin SV",
+        "weight": 0.03
+      },
+      {
+        "id": 33597,
+        "symbol": "FARTCOIN",
+        "name": "Fartcoin",
+        "weight": 0.03
+      },
+      {
+        "id": 29270,
+        "symbol": "AERO",
+        "name": "Aerodrome Finance",
+        "weight": 0.03
+      },
+      {
+        "id": 1376,
+        "symbol": "NEO",
+        "name": "Neo",
+        "weight": 0.03
+      },
+      {
+        "id": 6783,
+        "symbol": "AXS",
+        "name": "Axie Infinity",
+        "weight": 0.03
+      },
+      {
+        "id": 1437,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "weight": 0.03
+      },
+      {
+        "id": 28324,
+        "symbol": "DYDX",
+        "name": "dYdX",
+        "weight": 0.03
+      },
+      {
+        "id": 1966,
+        "symbol": "MANA",
+        "name": "Decentraland",
+        "weight": 0.03
+      },
+      {
+        "id": 18876,
+        "symbol": "APE",
+        "name": "ApeCoin",
+        "weight": 0.03
+      },
+      {
+        "id": 23254,
+        "symbol": "CORE",
+        "name": "Core",
+        "weight": 0.03
+      },
+      {
+        "id": 16086,
+        "symbol": "BTT",
+        "name": "BitTorrent [New]",
+        "weight": 0.03
+      },
+      {
+        "id": 6892,
+        "symbol": "EGLD",
+        "name": "MultiversX",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "date": "2025-01-03",
+    "timestamp": "2025-01-03T00:00:00Z",
+    "index_value": 208.69,
+    "index_name": "CMC100",
+    "constituents": [
+      {
+        "id": 1,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "weight": 61.56
+      },
+      {
+        "id": 1027,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "weight": 13.34
+      },
+      {
+        "id": 52,
+        "symbol": "XRP",
+        "name": "XRP",
+        "weight": 4.43
+      },
+      {
+        "id": 1839,
+        "symbol": "BNB",
+        "name": "BNB",
+        "weight": 3.26
+      },
+      {
+        "id": 5426,
+        "symbol": "SOL",
+        "name": "Solana",
+        "weight": 3.22
+      },
+      {
+        "id": 74,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "weight": 1.6
+      },
+      {
+        "id": 2010,
+        "symbol": "ADA",
+        "name": "Cardano",
+        "weight": 1.08
+      },
+      {
+        "id": 1958,
+        "symbol": "TRX",
+        "name": "TRON",
+        "weight": 0.73
+      },
+      {
+        "id": 5805,
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "weight": 0.52
+      },
+      {
+        "id": 11419,
+        "symbol": "TON",
+        "name": "Toncoin",
+        "weight": 0.46
+      },
+      {
+        "id": 1975,
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "weight": 0.45
+      },
+      {
+        "id": 5994,
+        "symbol": "SHIB",
+        "name": "Shiba Inu",
+        "weight": 0.43
+      },
+      {
+        "id": 512,
+        "symbol": "XLM",
+        "name": "Stellar",
+        "weight": 0.42
+      },
+      {
+        "id": 20947,
+        "symbol": "SUI",
+        "name": "Sui",
+        "weight": 0.42
+      },
+      {
+        "id": 4642,
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "weight": 0.36
+      },
+      {
+        "id": 6636,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "weight": 0.35
+      },
+      {
+        "id": 1831,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "weight": 0.29
+      },
+      {
+        "id": 24478,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "weight": 0.28
+      },
+      {
+        "id": 7083,
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "weight": 0.28
+      },
+      {
+        "id": 3957,
+        "symbol": "LEO",
+        "name": "UNUS SED LEO",
+        "weight": 0.27
+      },
+      {
+        "id": 2,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "weight": 0.25
+      },
+      {
+        "id": 32196,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "weight": 0.25
+      },
+      {
+        "id": 11092,
+        "symbol": "BGB",
+        "name": "Bitget Token",
+        "weight": 0.24
+      },
+      {
+        "id": 6535,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "weight": 0.2
+      },
+      {
+        "id": 21794,
+        "symbol": "APT",
+        "name": "Aptos",
+        "weight": 0.17
+      },
+      {
+        "id": 7278,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "weight": 0.16
+      },
+      {
+        "id": 8916,
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "weight": 0.16
+      },
+      {
+        "id": 27075,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "weight": 0.15
+      },
+      {
+        "id": 29420,
+        "symbol": "VIRTUAL",
+        "name": "Virtuals Protocol",
+        "weight": 0.15
+      },
+      {
+        "id": 3077,
+        "symbol": "VET",
+        "name": "VeChain",
+        "weight": 0.13
+      },
+      {
+        "id": 1321,
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "weight": 0.13
+      },
+      {
+        "id": 3635,
+        "symbol": "CRO",
+        "name": "Cronos",
+        "weight": 0.13
+      },
+      {
+        "id": 5690,
+        "symbol": "RENDER",
+        "name": "Render",
+        "weight": 0.13
+      },
+      {
+        "id": 28321,
+        "symbol": "POL",
+        "name": "POL (prev. MATIC)",
+        "weight": 0.13
+      },
+      {
+        "id": 328,
+        "symbol": "XMR",
+        "name": "Monero",
+        "weight": 0.12
+      },
+      {
+        "id": 6536,
+        "symbol": "OM",
+        "name": "MANTRA",
+        "weight": 0.12
+      },
+      {
+        "id": 22974,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "weight": 0.12
+      },
+      {
+        "id": 3773,
+        "symbol": "FET",
+        "name": "Artificial Superintelligence Alliance",
+        "weight": 0.11
+      },
+      {
+        "id": 2280,
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "weight": 0.11
+      },
+      {
+        "id": 3897,
+        "symbol": "OKB",
+        "name": "OKB",
+        "weight": 0.1
+      },
+      {
+        "id": 11841,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "weight": 0.1
+      },
+      {
+        "id": 20396,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "weight": 0.1
+      },
+      {
+        "id": 4030,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "weight": 0.1
+      },
+      {
+        "id": 30171,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "weight": 0.1
+      },
+      {
+        "id": 23095,
+        "symbol": "BONK",
+        "name": "Bonk",
+        "weight": 0.08
+      },
+      {
+        "id": 11840,
+        "symbol": "OP",
+        "name": "Optimism",
+        "weight": 0.08
+      },
+      {
+        "id": 22861,
+        "symbol": "TIA",
+        "name": "Celestia",
+        "weight": 0.08
+      },
+      {
+        "id": 10603,
+        "symbol": "IMX",
+        "name": "Immutable",
+        "weight": 0.08
+      },
+      {
+        "id": 2416,
+        "symbol": "THETA",
+        "name": "Theta Network",
+        "weight": 0.08
+      },
+      {
+        "id": 3794,
+        "symbol": "ATOM",
+        "name": "Cosmos",
+        "weight": 0.08
+      },
+      {
+        "id": 4847,
+        "symbol": "STX",
+        "name": "Stacks",
+        "weight": 0.08
+      },
+      {
+        "id": 7226,
+        "symbol": "INJ",
+        "name": "Injective",
+        "weight": 0.07
+      },
+      {
+        "id": 6719,
+        "symbol": "GRT",
+        "name": "The Graph",
+        "weight": 0.07
+      },
+      {
+        "id": 34466,
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "weight": 0.07
+      },
+      {
+        "id": 3513,
+        "symbol": "FTM",
+        "name": "Fantom (Migrated to Sonic)",
+        "weight": 0.07
+      },
+      {
+        "id": 32452,
+        "symbol": "MOVE",
+        "name": "Movement",
+        "weight": 0.07
+      },
+      {
+        "id": 10804,
+        "symbol": "FLOKI",
+        "name": "FLOKI",
+        "weight": 0.06
+      },
+      {
+        "id": 28752,
+        "symbol": "WIF",
+        "name": "dogwifhat",
+        "weight": 0.06
+      },
+      {
+        "id": 23149,
+        "symbol": "SEI",
+        "name": "Sei",
+        "weight": 0.06
+      },
+      {
+        "id": 21159,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "weight": 0.06
+      },
+      {
+        "id": 13502,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "weight": 0.06
+      },
+      {
+        "id": 8425,
+        "symbol": "JASMY",
+        "name": "JasmyCoin",
+        "weight": 0.06
+      },
+      {
+        "id": 7950,
+        "symbol": "FLR",
+        "name": "Flare",
+        "weight": 0.05
+      },
+      {
+        "id": 4157,
+        "symbol": "RUNE",
+        "name": "THORChain",
+        "weight": 0.05
+      },
+      {
+        "id": 8000,
+        "symbol": "LDO",
+        "name": "Lido DAO",
+        "weight": 0.05
+      },
+      {
+        "id": 6210,
+        "symbol": "SAND",
+        "name": "The Sandbox",
+        "weight": 0.05
+      },
+      {
+        "id": 8526,
+        "symbol": "RAY",
+        "name": "Raydium",
+        "weight": 0.05
+      },
+      {
+        "id": 7080,
+        "symbol": "GALA",
+        "name": "Gala",
+        "weight": 0.05
+      },
+      {
+        "id": 4269,
+        "symbol": "GT",
+        "name": "GateToken",
+        "weight": 0.05
+      },
+      {
+        "id": 5632,
+        "symbol": "AR",
+        "name": "Arweave",
+        "weight": 0.04
+      },
+      {
+        "id": 28177,
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "weight": 0.04
+      },
+      {
+        "id": 29210,
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "weight": 0.04
+      },
+      {
+        "id": 13855,
+        "symbol": "ENS",
+        "name": "Ethereum Name Service",
+        "weight": 0.04
+      },
+      {
+        "id": 2087,
+        "symbol": "KCS",
+        "name": "KuCoin Token",
+        "weight": 0.04
+      },
+      {
+        "id": 29743,
+        "symbol": "BRETT",
+        "name": "Brett (Based)",
+        "weight": 0.04
+      },
+      {
+        "id": 33597,
+        "symbol": "FARTCOIN",
+        "name": "Fartcoin",
+        "weight": 0.04
+      },
+      {
+        "id": 2634,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "weight": 0.04
+      },
+      {
+        "id": 3155,
+        "symbol": "QNT",
+        "name": "Quant",
+        "weight": 0.04
+      },
+      {
+        "id": 29270,
+        "symbol": "AERO",
+        "name": "Aerodrome Finance",
+        "weight": 0.04
+      },
+      {
+        "id": 4195,
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "weight": 0.04
+      },
+      {
+        "id": 32880,
+        "symbol": "KAIA",
+        "name": "Kaia",
+        "weight": 0.04
+      },
+      {
+        "id": 28298,
+        "symbol": "BEAM",
+        "name": "Beam",
+        "weight": 0.04
+      },
+      {
+        "id": 6538,
+        "symbol": "CRV",
+        "name": "Curve DAO Token",
+        "weight": 0.04
+      },
+      {
+        "id": 22691,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "weight": 0.04
+      },
+      {
+        "id": 28324,
+        "symbol": "DYDX",
+        "name": "dYdX",
+        "weight": 0.04
+      },
+      {
+        "id": 1720,
+        "symbol": "IOTA",
+        "name": "IOTA",
+        "weight": 0.04
+      },
+      {
+        "id": 4558,
+        "symbol": "FLOW",
+        "name": "Flow",
+        "weight": 0.04
+      },
+      {
+        "id": 23254,
+        "symbol": "CORE",
+        "name": "Core",
+        "weight": 0.04
+      },
+      {
+        "id": 2011,
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "weight": 0.04
+      },
+      {
+        "id": 1765,
+        "symbol": "EOS",
+        "name": "EOS",
+        "weight": 0.04
+      },
+      {
+        "id": 1518,
+        "symbol": "MKR",
+        "name": "Maker",
+        "weight": 0.04
+      },
+      {
+        "id": 3602,
+        "symbol": "BSV",
+        "name": "Bitcoin SV",
+        "weight": 0.03
+      },
+      {
+        "id": 5665,
+        "symbol": "HNT",
+        "name": "Helium",
+        "weight": 0.03
+      },
+      {
+        "id": 1376,
+        "symbol": "NEO",
+        "name": "Neo",
+        "weight": 0.03
+      },
+      {
+        "id": 6783,
+        "symbol": "AXS",
+        "name": "Axie Infinity",
+        "weight": 0.03
+      },
+      {
+        "id": 1437,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "weight": 0.03
+      },
+      {
+        "id": 1966,
+        "symbol": "MANA",
+        "name": "Decentraland",
+        "weight": 0.03
+      },
+      {
+        "id": 18876,
+        "symbol": "APE",
+        "name": "ApeCoin",
+        "weight": 0.03
+      },
+      {
+        "id": 16086,
+        "symbol": "BTT",
+        "name": "BitTorrent [New]",
+        "weight": 0.03
+      },
+      {
+        "id": 6892,
+        "symbol": "EGLD",
+        "name": "MultiversX",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "date": "2025-01-04",
+    "timestamp": "2025-01-04T00:00:00Z",
+    "index_value": 214.32,
+    "index_name": "CMC100",
+    "constituents": [
+      {
+        "id": 1,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "weight": 60.74
+      },
+      {
+        "id": 1027,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "weight": 13.58
+      },
+      {
+        "id": 52,
+        "symbol": "XRP",
+        "name": "XRP",
+        "weight": 4.4
+      },
+      {
+        "id": 5426,
+        "symbol": "SOL",
+        "name": "Solana",
+        "weight": 3.29
+      },
+      {
+        "id": 1839,
+        "symbol": "BNB",
+        "name": "BNB",
+        "weight": 3.21
+      },
+      {
+        "id": 74,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "weight": 1.75
+      },
+      {
+        "id": 2010,
+        "symbol": "ADA",
+        "name": "Cardano",
+        "weight": 1.2
+      },
+      {
+        "id": 1958,
+        "symbol": "TRX",
+        "name": "TRON",
+        "weight": 0.73
+      },
+      {
+        "id": 5805,
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "weight": 0.54
+      },
+      {
+        "id": 1975,
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "weight": 0.47
+      },
+      {
+        "id": 20947,
+        "symbol": "SUI",
+        "name": "Sui",
+        "weight": 0.47
+      },
+      {
+        "id": 11419,
+        "symbol": "TON",
+        "name": "Toncoin",
+        "weight": 0.46
+      },
+      {
+        "id": 5994,
+        "symbol": "SHIB",
+        "name": "Shiba Inu",
+        "weight": 0.45
+      },
+      {
+        "id": 512,
+        "symbol": "XLM",
+        "name": "Stellar",
+        "weight": 0.42
+      },
+      {
+        "id": 4642,
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "weight": 0.37
+      },
+      {
+        "id": 6636,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "weight": 0.37
+      },
+      {
+        "id": 1831,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "weight": 0.29
+      },
+      {
+        "id": 24478,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "weight": 0.28
+      },
+      {
+        "id": 7083,
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "weight": 0.28
+      },
+      {
+        "id": 2,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "weight": 0.27
+      },
+      {
+        "id": 3957,
+        "symbol": "LEO",
+        "name": "UNUS SED LEO",
+        "weight": 0.26
+      },
+      {
+        "id": 32196,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "weight": 0.25
+      },
+      {
+        "id": 11092,
+        "symbol": "BGB",
+        "name": "Bitget Token",
+        "weight": 0.24
+      },
+      {
+        "id": 6535,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "weight": 0.21
+      },
+      {
+        "id": 8916,
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "weight": 0.18
+      },
+      {
+        "id": 21794,
+        "symbol": "APT",
+        "name": "Aptos",
+        "weight": 0.17
+      },
+      {
+        "id": 7278,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "weight": 0.16
+      },
+      {
+        "id": 28321,
+        "symbol": "POL",
+        "name": "POL (prev. MATIC)",
+        "weight": 0.14
+      },
+      {
+        "id": 27075,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "weight": 0.14
+      },
+      {
+        "id": 3077,
+        "symbol": "VET",
+        "name": "VeChain",
+        "weight": 0.13
+      },
+      {
+        "id": 1321,
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "weight": 0.13
+      },
+      {
+        "id": 3635,
+        "symbol": "CRO",
+        "name": "Cronos",
+        "weight": 0.13
+      },
+      {
+        "id": 5690,
+        "symbol": "RENDER",
+        "name": "Render",
+        "weight": 0.13
+      },
+      {
+        "id": 22974,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "weight": 0.13
+      },
+      {
+        "id": 29420,
+        "symbol": "VIRTUAL",
+        "name": "Virtuals Protocol",
+        "weight": 0.13
+      },
+      {
+        "id": 328,
+        "symbol": "XMR",
+        "name": "Monero",
+        "weight": 0.12
+      },
+      {
+        "id": 6536,
+        "symbol": "OM",
+        "name": "MANTRA",
+        "weight": 0.12
+      },
+      {
+        "id": 30171,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "weight": 0.12
+      },
+      {
+        "id": 11841,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "weight": 0.11
+      },
+      {
+        "id": 3773,
+        "symbol": "FET",
+        "name": "Artificial Superintelligence Alliance",
+        "weight": 0.11
+      },
+      {
+        "id": 4030,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "weight": 0.11
+      },
+      {
+        "id": 2280,
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "weight": 0.11
+      },
+      {
+        "id": 3897,
+        "symbol": "OKB",
+        "name": "OKB",
+        "weight": 0.1
+      },
+      {
+        "id": 20396,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "weight": 0.1
+      },
+      {
+        "id": 23095,
+        "symbol": "BONK",
+        "name": "Bonk",
+        "weight": 0.09
+      },
+      {
+        "id": 3794,
+        "symbol": "ATOM",
+        "name": "Cosmos",
+        "weight": 0.09
+      },
+      {
+        "id": 11840,
+        "symbol": "OP",
+        "name": "Optimism",
+        "weight": 0.08
+      },
+      {
+        "id": 22861,
+        "symbol": "TIA",
+        "name": "Celestia",
+        "weight": 0.08
+      },
+      {
+        "id": 10603,
+        "symbol": "IMX",
+        "name": "Immutable",
+        "weight": 0.08
+      },
+      {
+        "id": 2416,
+        "symbol": "THETA",
+        "name": "Theta Network",
+        "weight": 0.08
+      },
+      {
+        "id": 4847,
+        "symbol": "STX",
+        "name": "Stacks",
+        "weight": 0.08
+      },
+      {
+        "id": 7226,
+        "symbol": "INJ",
+        "name": "Injective",
+        "weight": 0.07
+      },
+      {
+        "id": 6719,
+        "symbol": "GRT",
+        "name": "The Graph",
+        "weight": 0.07
+      },
+      {
+        "id": 28752,
+        "symbol": "WIF",
+        "name": "dogwifhat",
+        "weight": 0.07
+      },
+      {
+        "id": 34466,
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "weight": 0.07
+      },
+      {
+        "id": 21159,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "weight": 0.07
+      },
+      {
+        "id": 3513,
+        "symbol": "FTM",
+        "name": "Fantom (Migrated to Sonic)",
+        "weight": 0.07
+      },
+      {
+        "id": 32452,
+        "symbol": "MOVE",
+        "name": "Movement",
+        "weight": 0.07
+      },
+      {
+        "id": 10804,
+        "symbol": "FLOKI",
+        "name": "FLOKI",
+        "weight": 0.06
+      },
+      {
+        "id": 8000,
+        "symbol": "LDO",
+        "name": "Lido DAO",
+        "weight": 0.06
+      },
+      {
+        "id": 23149,
+        "symbol": "SEI",
+        "name": "Sei",
+        "weight": 0.06
+      },
+      {
+        "id": 13502,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "weight": 0.06
+      },
+      {
+        "id": 8425,
+        "symbol": "JASMY",
+        "name": "JasmyCoin",
+        "weight": 0.06
+      },
+      {
+        "id": 7950,
+        "symbol": "FLR",
+        "name": "Flare",
+        "weight": 0.05
+      },
+      {
+        "id": 29743,
+        "symbol": "BRETT",
+        "name": "Brett (Based)",
+        "weight": 0.05
+      },
+      {
+        "id": 4157,
+        "symbol": "RUNE",
+        "name": "THORChain",
+        "weight": 0.05
+      },
+      {
+        "id": 33597,
+        "symbol": "FARTCOIN",
+        "name": "Fartcoin",
+        "weight": 0.05
+      },
+      {
+        "id": 6210,
+        "symbol": "SAND",
+        "name": "The Sandbox",
+        "weight": 0.05
+      },
+      {
+        "id": 8526,
+        "symbol": "RAY",
+        "name": "Raydium",
+        "weight": 0.05
+      },
+      {
+        "id": 3155,
+        "symbol": "QNT",
+        "name": "Quant",
+        "weight": 0.05
+      },
+      {
+        "id": 28298,
+        "symbol": "BEAM",
+        "name": "Beam",
+        "weight": 0.05
+      },
+      {
+        "id": 7080,
+        "symbol": "GALA",
+        "name": "Gala",
+        "weight": 0.05
+      },
+      {
+        "id": 4269,
+        "symbol": "GT",
+        "name": "GateToken",
+        "weight": 0.05
+      },
+      {
+        "id": 2011,
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "weight": 0.05
+      },
+      {
+        "id": 5632,
+        "symbol": "AR",
+        "name": "Arweave",
+        "weight": 0.04
+      },
+      {
+        "id": 28177,
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "weight": 0.04
+      },
+      {
+        "id": 29210,
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "weight": 0.04
+      },
+      {
+        "id": 13855,
+        "symbol": "ENS",
+        "name": "Ethereum Name Service",
+        "weight": 0.04
+      },
+      {
+        "id": 5665,
+        "symbol": "HNT",
+        "name": "Helium",
+        "weight": 0.04
+      },
+      {
+        "id": 2087,
+        "symbol": "KCS",
+        "name": "KuCoin Token",
+        "weight": 0.04
+      },
+      {
+        "id": 2634,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "weight": 0.04
+      },
+      {
+        "id": 29270,
+        "symbol": "AERO",
+        "name": "Aerodrome Finance",
+        "weight": 0.04
+      },
+      {
+        "id": 1376,
+        "symbol": "NEO",
+        "name": "Neo",
+        "weight": 0.04
+      },
+      {
+        "id": 4195,
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "weight": 0.04
+      },
+      {
+        "id": 32880,
+        "symbol": "KAIA",
+        "name": "Kaia",
+        "weight": 0.04
+      },
+      {
+        "id": 6538,
+        "symbol": "CRV",
+        "name": "Curve DAO Token",
+        "weight": 0.04
+      },
+      {
+        "id": 22691,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "weight": 0.04
+      },
+      {
+        "id": 28324,
+        "symbol": "DYDX",
+        "name": "dYdX",
+        "weight": 0.04
+      },
+      {
+        "id": 1720,
+        "symbol": "IOTA",
+        "name": "IOTA",
+        "weight": 0.04
+      },
+      {
+        "id": 4558,
+        "symbol": "FLOW",
+        "name": "Flow",
+        "weight": 0.04
+      },
+      {
+        "id": 16086,
+        "symbol": "BTT",
+        "name": "BitTorrent [New]",
+        "weight": 0.04
+      },
+      {
+        "id": 1765,
+        "symbol": "EOS",
+        "name": "EOS",
+        "weight": 0.04
+      },
+      {
+        "id": 1518,
+        "symbol": "MKR",
+        "name": "Maker",
+        "weight": 0.04
+      },
+      {
+        "id": 3602,
+        "symbol": "BSV",
+        "name": "Bitcoin SV",
+        "weight": 0.03
+      },
+      {
+        "id": 6783,
+        "symbol": "AXS",
+        "name": "Axie Infinity",
+        "weight": 0.03
+      },
+      {
+        "id": 1437,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "weight": 0.03
+      },
+      {
+        "id": 1966,
+        "symbol": "MANA",
+        "name": "Decentraland",
+        "weight": 0.03
+      },
+      {
+        "id": 18876,
+        "symbol": "APE",
+        "name": "ApeCoin",
+        "weight": 0.03
+      },
+      {
+        "id": 23254,
+        "symbol": "CORE",
+        "name": "Core",
+        "weight": 0.03
+      },
+      {
+        "id": 6892,
+        "symbol": "EGLD",
+        "name": "MultiversX",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "date": "2025-01-05",
+    "timestamp": "2025-01-05T00:00:00Z",
+    "index_value": 214.82,
+    "index_name": "CMC100",
+    "constituents": [
+      {
+        "id": 1,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "weight": 60.63
+      },
+      {
+        "id": 1027,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "weight": 13.73
+      },
+      {
+        "id": 52,
+        "symbol": "XRP",
+        "name": "XRP",
+        "weight": 4.33
+      },
+      {
+        "id": 5426,
+        "symbol": "SOL",
+        "name": "Solana",
+        "weight": 3.26
+      },
+      {
+        "id": 1839,
+        "symbol": "BNB",
+        "name": "BNB",
+        "weight": 3.2
+      },
+      {
+        "id": 74,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "weight": 1.81
+      },
+      {
+        "id": 2010,
+        "symbol": "ADA",
+        "name": "Cardano",
+        "weight": 1.17
+      },
+      {
+        "id": 1958,
+        "symbol": "TRX",
+        "name": "TRON",
+        "weight": 0.73
+      },
+      {
+        "id": 5805,
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "weight": 0.55
+      },
+      {
+        "id": 20947,
+        "symbol": "SUI",
+        "name": "Sui",
+        "weight": 0.5
+      },
+      {
+        "id": 1975,
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "weight": 0.47
+      },
+      {
+        "id": 5994,
+        "symbol": "SHIB",
+        "name": "Shiba Inu",
+        "weight": 0.45
+      },
+      {
+        "id": 11419,
+        "symbol": "TON",
+        "name": "Toncoin",
+        "weight": 0.45
+      },
+      {
+        "id": 512,
+        "symbol": "XLM",
+        "name": "Stellar",
+        "weight": 0.43
+      },
+      {
+        "id": 6636,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "weight": 0.37
+      },
+      {
+        "id": 4642,
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "weight": 0.36
+      },
+      {
+        "id": 1831,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "weight": 0.3
+      },
+      {
+        "id": 7083,
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "weight": 0.29
+      },
+      {
+        "id": 24478,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "weight": 0.28
+      },
+      {
+        "id": 2,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "weight": 0.26
+      },
+      {
+        "id": 3957,
+        "symbol": "LEO",
+        "name": "UNUS SED LEO",
+        "weight": 0.26
+      },
+      {
+        "id": 32196,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "weight": 0.26
+      },
+      {
+        "id": 11092,
+        "symbol": "BGB",
+        "name": "Bitget Token",
+        "weight": 0.22
+      },
+      {
+        "id": 6535,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "weight": 0.21
+      },
+      {
+        "id": 8916,
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "weight": 0.18
+      },
+      {
+        "id": 21794,
+        "symbol": "APT",
+        "name": "Aptos",
+        "weight": 0.17
+      },
+      {
+        "id": 7278,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "weight": 0.16
+      },
+      {
+        "id": 28321,
+        "symbol": "POL",
+        "name": "POL (prev. MATIC)",
+        "weight": 0.14
+      },
+      {
+        "id": 27075,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "weight": 0.14
+      },
+      {
+        "id": 29420,
+        "symbol": "VIRTUAL",
+        "name": "Virtuals Protocol",
+        "weight": 0.14
+      },
+      {
+        "id": 3077,
+        "symbol": "VET",
+        "name": "VeChain",
+        "weight": 0.13
+      },
+      {
+        "id": 1321,
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "weight": 0.13
+      },
+      {
+        "id": 3635,
+        "symbol": "CRO",
+        "name": "Cronos",
+        "weight": 0.13
+      },
+      {
+        "id": 5690,
+        "symbol": "RENDER",
+        "name": "Render",
+        "weight": 0.13
+      },
+      {
+        "id": 22974,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "weight": 0.13
+      },
+      {
+        "id": 11841,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "weight": 0.12
+      },
+      {
+        "id": 6536,
+        "symbol": "OM",
+        "name": "MANTRA",
+        "weight": 0.12
+      },
+      {
+        "id": 30171,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "weight": 0.12
+      },
+      {
+        "id": 328,
+        "symbol": "XMR",
+        "name": "Monero",
+        "weight": 0.11
+      },
+      {
+        "id": 3773,
+        "symbol": "FET",
+        "name": "Artificial Superintelligence Alliance",
+        "weight": 0.11
+      },
+      {
+        "id": 4030,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "weight": 0.11
+      },
+      {
+        "id": 2280,
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "weight": 0.11
+      },
+      {
+        "id": 3897,
+        "symbol": "OKB",
+        "name": "OKB",
+        "weight": 0.1
+      },
+      {
+        "id": 20396,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "weight": 0.1
+      },
+      {
+        "id": 11840,
+        "symbol": "OP",
+        "name": "Optimism",
+        "weight": 0.09
+      },
+      {
+        "id": 3794,
+        "symbol": "ATOM",
+        "name": "Cosmos",
+        "weight": 0.09
+      },
+      {
+        "id": 23095,
+        "symbol": "BONK",
+        "name": "Bonk",
+        "weight": 0.08
+      },
+      {
+        "id": 22861,
+        "symbol": "TIA",
+        "name": "Celestia",
+        "weight": 0.08
+      },
+      {
+        "id": 10603,
+        "symbol": "IMX",
+        "name": "Immutable",
+        "weight": 0.08
+      },
+      {
+        "id": 2416,
+        "symbol": "THETA",
+        "name": "Theta Network",
+        "weight": 0.08
+      },
+      {
+        "id": 34466,
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "weight": 0.08
+      },
+      {
+        "id": 4847,
+        "symbol": "STX",
+        "name": "Stacks",
+        "weight": 0.08
+      },
+      {
+        "id": 7226,
+        "symbol": "INJ",
+        "name": "Injective",
+        "weight": 0.07
+      },
+      {
+        "id": 6719,
+        "symbol": "GRT",
+        "name": "The Graph",
+        "weight": 0.07
+      },
+      {
+        "id": 28752,
+        "symbol": "WIF",
+        "name": "dogwifhat",
+        "weight": 0.07
+      },
+      {
+        "id": 21159,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "weight": 0.07
+      },
+      {
+        "id": 3513,
+        "symbol": "FTM",
+        "name": "Fantom (Migrated to Sonic)",
+        "weight": 0.07
+      },
+      {
+        "id": 32452,
+        "symbol": "MOVE",
+        "name": "Movement",
+        "weight": 0.07
+      },
+      {
+        "id": 10804,
+        "symbol": "FLOKI",
+        "name": "FLOKI",
+        "weight": 0.06
+      },
+      {
+        "id": 8000,
+        "symbol": "LDO",
+        "name": "Lido DAO",
+        "weight": 0.06
+      },
+      {
+        "id": 23149,
+        "symbol": "SEI",
+        "name": "Sei",
+        "weight": 0.06
+      },
+      {
+        "id": 13502,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "weight": 0.06
+      },
+      {
+        "id": 8425,
+        "symbol": "JASMY",
+        "name": "JasmyCoin",
+        "weight": 0.06
+      },
+      {
+        "id": 7950,
+        "symbol": "FLR",
+        "name": "Flare",
+        "weight": 0.05
+      },
+      {
+        "id": 29743,
+        "symbol": "BRETT",
+        "name": "Brett (Based)",
+        "weight": 0.05
+      },
+      {
+        "id": 4157,
+        "symbol": "RUNE",
+        "name": "THORChain",
+        "weight": 0.05
+      },
+      {
+        "id": 6210,
+        "symbol": "SAND",
+        "name": "The Sandbox",
+        "weight": 0.05
+      },
+      {
+        "id": 8526,
+        "symbol": "RAY",
+        "name": "Raydium",
+        "weight": 0.05
+      },
+      {
+        "id": 7080,
+        "symbol": "GALA",
+        "name": "Gala",
+        "weight": 0.05
+      },
+      {
+        "id": 4269,
+        "symbol": "GT",
+        "name": "GateToken",
+        "weight": 0.05
+      },
+      {
+        "id": 2011,
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "weight": 0.05
+      },
+      {
+        "id": 5632,
+        "symbol": "AR",
+        "name": "Arweave",
+        "weight": 0.04
+      },
+      {
+        "id": 28177,
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "weight": 0.04
+      },
+      {
+        "id": 3602,
+        "symbol": "BSV",
+        "name": "Bitcoin SV",
+        "weight": 0.04
+      },
+      {
+        "id": 29210,
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "weight": 0.04
+      },
+      {
+        "id": 13855,
+        "symbol": "ENS",
+        "name": "Ethereum Name Service",
+        "weight": 0.04
+      },
+      {
+        "id": 5665,
+        "symbol": "HNT",
+        "name": "Helium",
+        "weight": 0.04
+      },
+      {
+        "id": 2087,
+        "symbol": "KCS",
+        "name": "KuCoin Token",
+        "weight": 0.04
+      },
+      {
+        "id": 33597,
+        "symbol": "FARTCOIN",
+        "name": "Fartcoin",
+        "weight": 0.04
+      },
+      {
+        "id": 2634,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "weight": 0.04
+      },
+      {
+        "id": 3155,
+        "symbol": "QNT",
+        "name": "Quant",
+        "weight": 0.04
+      },
+      {
+        "id": 29270,
+        "symbol": "AERO",
+        "name": "Aerodrome Finance",
+        "weight": 0.04
+      },
+      {
+        "id": 1376,
+        "symbol": "NEO",
+        "name": "Neo",
+        "weight": 0.04
+      },
+      {
+        "id": 32880,
+        "symbol": "KAIA",
+        "name": "Kaia",
+        "weight": 0.04
+      },
+      {
+        "id": 6538,
+        "symbol": "CRV",
+        "name": "Curve DAO Token",
+        "weight": 0.04
+      },
+      {
+        "id": 28298,
+        "symbol": "BEAM",
+        "name": "Beam",
+        "weight": 0.04
+      },
+      {
+        "id": 22691,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "weight": 0.04
+      },
+      {
+        "id": 28324,
+        "symbol": "DYDX",
+        "name": "dYdX",
+        "weight": 0.04
+      },
+      {
+        "id": 1720,
+        "symbol": "IOTA",
+        "name": "IOTA",
+        "weight": 0.04
+      },
+      {
+        "id": 4558,
+        "symbol": "FLOW",
+        "name": "Flow",
+        "weight": 0.04
+      },
+      {
+        "id": 16086,
+        "symbol": "BTT",
+        "name": "BitTorrent [New]",
+        "weight": 0.04
+      },
+      {
+        "id": 1765,
+        "symbol": "EOS",
+        "name": "EOS",
+        "weight": 0.04
+      },
+      {
+        "id": 1518,
+        "symbol": "MKR",
+        "name": "Maker",
+        "weight": 0.04
+      },
+      {
+        "id": 4195,
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "weight": 0.03
+      },
+      {
+        "id": 6783,
+        "symbol": "AXS",
+        "name": "Axie Infinity",
+        "weight": 0.03
+      },
+      {
+        "id": 1437,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "weight": 0.03
+      },
+      {
+        "id": 1966,
+        "symbol": "MANA",
+        "name": "Decentraland",
+        "weight": 0.03
+      },
+      {
+        "id": 18876,
+        "symbol": "APE",
+        "name": "ApeCoin",
+        "weight": 0.03
+      },
+      {
+        "id": 23254,
+        "symbol": "CORE",
+        "name": "Core",
+        "weight": 0.03
+      },
+      {
+        "id": 6892,
+        "symbol": "EGLD",
+        "name": "MultiversX",
+        "weight": 0.03
+      }
+    ]
+  }
+]
